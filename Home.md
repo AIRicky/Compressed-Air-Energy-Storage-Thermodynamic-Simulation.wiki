@@ -1,3 +1,10 @@
 Welcome to the Compressed-Air-Energy-Storage-Thermodynamic-Simulation wiki!
 
 This is a comprehensive simulation platform to investigate the thermodynamics of adiabatic compressed air energy storage with the consideration of part-load operation characteristics. 
+
+
+Part I:  The detailed introduction of the simulation platform.
+
+Part II: An application of the simulation platform in power system operation. Please refer to _LI Rui,CHEN Laijun,MEI Shengwei, et al_.[Modelling the Off-design Operation Characteristics of Advanced Adiabatic Compressed Air Energy Storage and Cooperative Analysis of Hybrid Wind Power and Energy Storage System](http://www.aeps-info.com/aeps/ch/reader/view_abstract.aspx?file_no=20180829002&flag=1)[J].Automation of Electric Power Systems,2019,43(11):25-33. DOI: 10.7500/AEPS20180829002.
+
+To investigate the impact of the part-load characteristics of internal components such as compressor, air turbine and heat exchanger on the off-design operation of advanced adiabatic compressed air energy storage(AA-CAES), detailed analysis on the part-load thermodynamics characteristic of each component and off-design operation of AA-CAES are performed. Dual state-of-charge(SOC)model is proposed including the gas storage level of the gas storage unit and the heat storage level of high-temperature thermal storage unit. With a set of off-design characteristic curves, coupling relationship between SOC of the thermal storage unit and SOC of the air storage unit is established. Thus an off-design operation model for the AA-CAES considering part-load characteristic of each component is established and estimation problem of wind power and energy storage hybrid system's generation capicity is analyzed. The simulation results show that the impact of part-load characteristics of each component resulting from the off-design operation of AA-CAES on the generation capacity of wind power and energy storage hybrid system cannot be ignored. Compared with the situation of ignoring off-design conditions, the capacity factor could discount over 4% caused by the off-design characteristics in the wind-rich areas.
